@@ -1,36 +1,46 @@
 const portfolioData = {
-    pravnik: {
-      url: './pravnik.html',
-      title: 'Advokátska kancelária',
-      link: 'https://www.aktrokan.sk'
-    },
-    epassport: {
-      url: './epassport.html',
-      title: 'ePassport'
-    },
-    martinavalach: {
-      url: '/martinavalach.html',
-      title: 'Martin a Valach'
-    },
-    roxy: {
-      url: 'public/roxy.html',
-      title: 'Roxy Catering',
-      link: 'https://www.roxycatering.sk'
-    },
-    shopmaster: {
-      url: 'public/shopmaster.html',
-      title: 'Shopmaster 3000'
-    },
-    sigmatech: {
-      url: '/sigmatech.html',
-      title: 'Sigma Tech',
-      link: 'https://www.sigmatech.site'
-    },
-    jurgo: {
-      url: '/jurgo.html',
-      title: 'Jurgo'
-    },
-  };
+  zigo: {
+    url: './public/zigo.html',
+    title: 'Peter Zigo',
+    link: 'https://www.peterzigo.sk'
+  },
+  herman: {
+    url: './herman.html',
+    title: 'Green Star',
+    link: 'https://www.greenstar.sk'
+  },
+  pravnik: {
+    url: './pravnik.html',
+    title: 'Advokátska kancelária',
+    link: 'https://www.aktrokan.sk'
+  },
+  epassport: {
+    url: './epassport.html',
+    title: 'ePassport'
+  },
+  martinavalach: {
+    url: '/martinavalach.html',
+    title: 'Martin a Valach'
+  },
+  roxy: {
+    url: 'public/roxy.html',
+    title: 'Roxy Catering',
+    link: 'https://www.roxycatering.sk'
+  },
+  shopmaster: {
+    url: 'public/shopmaster.html',
+    title: 'Shopmaster 3000'
+  },
+  sigmatech: {
+    url: '/sigmatech.html',
+    title: 'Sigma Tech',
+    link: 'https://www.sigmatech.site'
+  },
+  jurgo: {
+    url: '/jurgo.html',
+    title: 'Jurgo'
+  },
+};
   
 
   window.loadModalContent = function(content) {

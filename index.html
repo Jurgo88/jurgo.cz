@@ -1,47 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="sk">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="./assets/img/favicon.png?v=1">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Jurgo">
     <meta name="description" content="Tvoríme pre Vás moderné webové aplikácie. Zverte Váš projekt do rúk odborníkov.">
-    <meta name="keywords" content="web, webstranka, stranka, tvorba webstranok, webdizajn, weby, hosting, IT, software, grafika, logo, tvorba webu, web zadarmo, Jurgo.cz, Jurgo, Jurgo.sk, topolcany, bratislava, webova aplikacia, mobilna aplikacia">
+    <meta name="keywords" content="web, tvorba webstránok, webdizajn, hosting, IT, software, grafika, logo, Jurgo.cz, Jurgo.sk, moderné weby">
     <meta name="robots" content="index, follow">
-    <meta name="revisit-after" content="7 days">
-    <meta name="language" content="slovak">
-    <meta name="generator" content="VS Code">
-    <meta name="theme-color" content="#ffffff">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="./assets/img/favicon.png">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Jurgo">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="application-name" content="Jurgo">
-    <meta name="msapplication-navbutton-color" content="#ffffff">
-    <meta name="msapplication-starturl" content="https://www.jurgo.cz">
-    <meta name="msapplication-TileImage" content="./assets/img/favicon.png">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-config" content="./browserconfig.xml">
-    <meta name="msapplication-square70x70logo" content="./assets/img/favicon.png">
-    <meta name="msapplication-square150x150logo" content="./assets/img/favicon.png">
-    <meta name="msapplication-wide310x150logo" content="./assets/img/favicon.png">
-    <meta name="msapplication-square310x310logo" content="./assets/img/favicon.png">
-    <meta name="msapplication-notification" content="frequency=30;polling-uri=http://notifications.buildmypinnedsite.com/?feed=https://www.jurgo.cz/feed.xml&amp;id=1;polling-uri2=http://notifications.buildmypinnedsite.com/?feed=https://www.jurgo.cz/feed.xml&amp;id=2;polling-uri3=http://notifications.buildmypinnedsite.com/?feed=https://www.jurgo.cz/feed.xml&amp;id=3;polling-uri4=http://notifications.buildmypinnedsite.com/?feed=https://www.jurgo.cz/feed.xml&amp;id=4;polling-uri5=http://notifications.buildmypinnedsite.com/?feed=https://www.jurgo.cz/feed.xml&amp;id=5; cycle=1">
-    <meta name="msapplication-task" content="name=Kontakt;action-uri=https://www.jurgo.cz/kontakt;icon-uri=https://www.jurgo.cz/assets/img/favicon.png">
-    <meta name="msapplication-task" content="name=Portfólio;action-uri=https://www.jurgo.cz/portfolio;icon-uri=https://www.jurgo.cz/assets/img/favicon.png">
-    <meta name="msapplication-task" content="name=O nás;action-uri=https://www.jurgo.cz/o-nas;icon-uri=https://www.jurgo.cz/assets/img/favicon.png">
-    <meta name="msapplication-task" content="name=Domov;action-uri=https://www.jurgo.cz;icon-uri=https://www.jurgo.cz/assets/img/favicon.png">
-    <meta name="msapplication-task" content="name=RSS;action-uri=https://www.jurgo.cz/feed.xml;icon-uri=https://www.jurgo.cz/assets/img/favicon.png">
 
-    
+    <link rel="canonical" href="https://jurgo.sk/">
+
+
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Jurgo.sk - Moderné webové aplikácie">
+    <meta property="og:description" content="Tvoríme pre Vás moderné webové aplikácie. Zverte Váš projekt do rúk odborníkov.">
+    <meta property="og:image" content="./assets/img/Logo.png"> <!-- Updated image URL to match the site -->
+    <meta property="og:url" content="https://www.jurgo.sk">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sk_SK">
+    <meta property="og:site_name" content="Jurgo.sk"> <!-- Added site name for better SEO -->
 
     <!--     Fonts and icons     -->
     <!-- <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:400,700|Material+Icons" />
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css"> -->
     <script src="https://kit.fontawesome.com/fc3a6f972f.js" crossorigin="anonymous"></script>
 
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -71,8 +57,9 @@
 
     
 
-    <title>Jurgo.cz</title>
+    <title>Jurgo.sk</title>
   </head>
+  
   <body>
     <div id="app">
       <!-- HEADER -->
@@ -216,11 +203,34 @@
             <div class="section text-center">
                 <br>
                 <h2 class="title">Portfólio </h2>
+                <hr>
                 <p class="description">Preskúmajte naše nedávne projekty a inšpirujte sa riešeniami, ktoré sme vytvorili. Kliknutím na "Detail" sa dozviete viac o jednotlivých projektoch.</p>
                 <br>
 
                 <!-- Masonry container -->
                 <div id="masonry-container" class="grid">
+
+                  <div class="grid-item card">
+                    <img src="assets/img/portfolio/zigo.PNG" class="card-img-top" alt="peterzigo.sk">
+                    <div class="card-body">
+                        <h5 class="card-title">Webstránka</h5>
+                        <p class="card-text">Osobný web pre fotografa, ktorý sa venuje najmä svadobnej fotografii ale aj foteniu portrétov a iných nádherných fotiek</p>
+                        <button type="button" class="myBtn" data-bs-toggle="modal" data-bs-target="#exampleModal" data-content="zigo">
+                          Detail
+                        </button>
+                      </div>
+                  </div>
+
+                  <div class="grid-item card">
+                    <img src="assets/img/portfolio/herman.PNG" class="card-img-top" alt="greenstar.sk">
+                    <div class="card-body">
+                        <h5 class="card-title">Webstránka</h5>
+                        <p class="card-text">Firemný web pre spoločnosť Green Star, pôsobiaca v oblasti ekologických riešení.</p>
+                        <button type="button" class="myBtn" data-bs-toggle="modal" data-bs-target="#exampleModal" data-content="herman">
+                          Detail
+                        </button>
+                      </div>
+                  </div>
 
                     <div class="grid-item card">
                       <img src="assets/img/portfolio/aktrokan.PNG" class="card-img-top" alt="...">
@@ -234,6 +244,17 @@
                     </div>
 
                     <div class="grid-item card">
+                      <img src="assets/img/portfolio/martinavalach.PNG" class="card-img-top" alt="...">
+                      <div class="card-body">
+                          <h5 class="card-title">Webstránka</h5>
+                          <p class="card-text">Prezentačný web pre partiu mladých hudobníkov z Topoľčian, pôsobiacich po celom Slovensku.</p>
+                          <button type="button" class="myBtn"  data-bs-toggle="modal" data-bs-target="#exampleModal" data-content="martinavalach">
+                            Detail
+                          </button>
+                      </div>
+                  </div>
+
+                    <div class="grid-item card">
                         <img src="assets/img/portfolio/epassport.PNG" class="card-img-top" alt="...">
                         <div class="card-body">
                             <h5 class="card-title">Webová aplikácia</h5>
@@ -244,16 +265,7 @@
                         </div>
                     </div>
   
-                    <div class="grid-item card">
-                        <img src="assets/img/portfolio/martinavalach.PNG" class="card-img-top" alt="...">
-                        <div class="card-body">
-                            <h5 class="card-title">Webstránka</h5>
-                            <p class="card-text">Prezentačný web pre partiu mladých hudobníkov z Topoľčian, pôsobiacich po celom Slovensku.</p>
-                            <button type="button" class="myBtn"  data-bs-toggle="modal" data-bs-target="#exampleModal" data-content="martinavalach">
-                              Detail
-                            </button>
-                        </div>
-                    </div>
+
     
                     <div class="grid-item card">
                         <img src="assets/img/portfolio/roxy.PNG" class="card-img-top" alt="...">
@@ -398,6 +410,7 @@
           <div class="section text-center">
             <br>
             <h2 class="title">Kontakt</h2>
+            <hr>
             <p class="description">Ak máte záujem o naše služby alebo máte nejaké otázky, neváhajte nás kontaktovať. Rádi Vám pomôžeme.</p>
             <br>
             <div class="row">
@@ -489,7 +502,7 @@
       <footer class="footer">
         <div class="container">
           <div class="row">
-              <p>&copy; <span id="year"></span>   Created by <a href="https://www.jurgo.cz/" > Jurgo</a></p>            
+              <p>&copy; <span id="year"></span>   Created by <a href="https://www.jurgo.sk/" > Jurgo</a></p>            
           </div>
         </div>
       </footer>

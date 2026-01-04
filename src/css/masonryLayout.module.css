@@ -14,7 +14,7 @@
     transform: scale(1.5); /* Pridá zväčšenie pre triedu 'gigante' */
     z-index: 1;
     transition: transform 1.2s;
-    cursor: pointer;
+    /* cursor: pointer; */
   }
   
   .card {

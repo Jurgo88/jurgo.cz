@@ -37,12 +37,72 @@ import '../../node_modules/bootstrap/dist/js/bootstrap.min.js';
 import { stickyNavbar } from './stickyNavbar.js';
 import { masonryLayout } from './masonryLayout.js';
 // import { createModal } from './modal.js';
+import gsap from 'gsap';
+import ScrollTrigger from 'gsap/ScrollTrigger';
 
 console.log('main.js is working');
 
 stickyNavbar();
 masonryLayout();
 // createModal();
+
+// GSAP animations
+gsap.registerPlugin(ScrollTrigger);
+
+
+let timeline = gsap.timeline({
+  defaults: { duration: 1,ease: 'bounce' },
+  scrollTrigger: {
+    trigger: '.hero',
+    start: 'top 50%',
+    end: 'bottom 50%',
+    toggleActions: 'play none none reverse',
+  },
+});
+
+timeline
+.from('.sticky-top', { opacity: 0,  y: -500, })
+.from('.hero', { opacity: 0,  y: -500 })
+.from('.heroButton', {
+  opacity: 0,
+  y: 500,
+  ease: 'power4.out',
+})
+.from('.title', { opacity: 0,  x: -500, ease: 'bounce' })
+
+let timeline2 = gsap.timeline({
+    defaults: { duration: 1,ease: 'bounce' },
+    scrollTrigger: {
+        trigger: '.about-us',
+        start: 'top 10%',
+        end: 'bottom 50%',
+        pin: true,
+        scrub: 0.8,
+        toggleActions: 'play none none reverse',
+    },
+});
+
+timeline2
+.from('.description', { opacity: 0,  y: -120 })
+.from('.info', { opacity: 0,  x: -160, ease: 'power4.out' })
+.to('.info', {
+    opacity: 1,
+    ease: 'power4.out',
+})
+// .fromTo('.info', {
+//     x: -500,
+//     ease: 'power4.out',
+// }, {
+//     opacity: 1,
+//     x: 0,
+//     ease: 'power4.out',
+// })
+
+
+
+
+
+
 
 // document.getElementById("modalButton").addEventListener("click", function() {
 //   createModal();

@@ -14,6 +14,13 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+body {
+  font-family: "Space Grotesk", sans-serif !important;
+}
+
+
+
 .myBtn {
   background-color: var(--secondary-color);
   color: white;
@@ -29,8 +36,8 @@
 }
 .myBtn:hover {
   background-color: #646cffcb;
-  scale: 0.9;
-  font-size: 2.0rem;
+  /* scale: 0.9; */
+  font-size: 1.8rem;
   transition:  0.4s;
   border: none;
 }
@@ -251,6 +258,9 @@ nav li:hover {
 #portfolio {
   background-image: linear-gradient(to bottom, #2a1a7a, #3a2d99, #4941ba, #5756dc, #646cff);
 }
+#portfolio p {
+  padding: 5px 0;
+}
 #portfolio .container {
   position: relative;
   top: -150px;
@@ -300,7 +310,7 @@ nav li:hover {
   transform: scale(1.5); /* Pridá zväčšenie pre triedu 'gigante' */
   z-index: 1;
   transition: transform 1.2s;
-  cursor: pointer;
+  /* cursor: pointer; */
 }
 
 .card {
@@ -367,7 +377,7 @@ nav li:hover {
   padding-top: 120px;
 }
 #contact p {
-  padding: 5%;
+  padding: 5px 0;
 }
 #contact a {
   /* color: #242424; */
